@@ -12,10 +12,11 @@ AOS.init({
 =========================== */
 
 const words = [
-  "Full Stack Developer",
+  "Java Full Stack Developer",
+  "Spring Boot Developer",
   "MERN Stack Developer",
-  "Python Programmer",
-  "MCA Student",
+  "React.js Developer",
+  "MCA Graduate",
   "Problem Solver"
 ];
 
